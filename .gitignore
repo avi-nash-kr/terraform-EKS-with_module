@@ -1,0 +1,7 @@
+/backend/.terraform.lock.hcl
+/backend/.terraform/
+/backend/terraform.tfstate
+/backend/terraform.tfstate.backup
+
+/.terraform/
+.terraform.lock.hcl
